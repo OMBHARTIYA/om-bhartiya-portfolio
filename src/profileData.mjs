@@ -1,115 +1,115 @@
 export const profile = {
-  name: 'Om Bhartiya',
-  headline: 'Data & Reporting Analyst',
-  heroPrimary: 'Data & Reporting Analyst',
-  heroStack: 'Power BI · SQL · Oracle ERP · Process Automation',
-  heroTagline: 'From operational complexity to decision-ready data.',
-  location: 'Poznań, Poland',
-  email: 'ombhartiya16@gmail.com',
-  phoneDisplay: '+48 516 901 712',
-  phoneHref: '+48516901712',
-  linkedin: 'https://www.linkedin.com/in/om-bhartiya-b22279185/',
-  github: 'https://github.com/OMBHARTIYA?tab=repositories',
-  portfolio: 'https://ombhartiya.github.io/om-bhartiya-portfolio/',
-  cvAsset: 'assets/om-bhartiya-reporting-analyst-cv.pdf',
-  availability: 'Poznań-based · open to relocation and on-site, hybrid or remote opportunities',
-  targetRoles: 'Data Analyst, Business Intelligence Analyst, Reporting Analyst and Operations Analyst roles in Poland — junior positions included — where reporting, data quality and automation support better decisions.',
-  footerSkills: 'Power BI · SQL · Oracle ERP · Process Automation',
+  name: "Om Bhartiya",
+  headline: "Data & Reporting Analyst",
+  heroPrimary: "Data & Reporting Analyst",
+  heroStack: "Power BI · Operations Reporting · Microsoft Fabric",
+  heroTagline: "From operational complexity to decision-ready data.",
+  location: "Poznań, Poland",
+  email: "ombhartiya16@gmail.com",
+  phoneDisplay: "+48 516 901 712",
+  phoneHref: "+48516901712",
+  linkedin: "https://www.linkedin.com/in/om-bhartiya-b22279185/",
+  github: "https://github.com/OMBHARTIYA?tab=repositories",
+  portfolio: "https://ombhartiya.github.io/om-bhartiya-portfolio/",
+  cvAsset: "assets/om-bhartiya-reporting-analyst-cv.pdf?v=20261129",
+  availability: "Poznań-based · open to relocation and on-site, hybrid or remote opportunities",
+  targetRoles: "reporting, data and operations analyst roles in Poland, where better reporting supports better decisions.",
+  footerSkills: "Power BI · Operations Reporting · Oracle ERP",
   summary:
-    'I work where operational process meets reporting. Four years across manufacturing operations and analytics, with a B.Eng. in Engineering & Industrial Management from Poznań University of Technology. Three years at Flex Films Europa (UFlex Group) working daily inside Oracle ERP — reconciling system records against live production output, issuing daily management reporting and maintaining the process documentation behind recurring checks. Most recently at DEFOR SA, where I set up the company’s first centralised Power BI reporting as sole analyst. I build with AI-assisted tooling and say so. My SQL is at a basic level and I am strengthening it through practical projects.'
+    "I turn operational data into KPI reporting, data models and automated data flows, with over 4 years across manufacturing and reporting work. At DEFOR SA I built the company’s first Power BI reporting, bringing 3D building models and project data into one view and making reporting about 25% faster. When full refreshes overloaded the backend, I moved the data flow to Microsoft Fabric, built through AI-assisted coding. Before that, I spent 3 years on shift reporting and Oracle ERP checks at Flex Films Europa (UFlex Group). I hold a B.Eng. in Engineering & Industrial Management from Poznań University of Technology. My SQL is at a basic level and I am strengthening it through practice."
 };
 
 export const verifiedScope = [
-  { value: 'Four years', label: 'operations and reporting experience' },
-  { value: 'Up to 15', label: 'business stakeholders supported' },
-  { value: '4', label: 'data sources unified in one model' },
-  { value: '10', label: 'production stages covered' }
+  { value: "Over 4 years", label: "operations and reporting experience" },
+  { value: "15", label: "stakeholders using the reports" },
+  { value: "About 25%", label: "faster management reporting" },
+  { value: "99%", label: "data accuracy in the unified view" }
 ];
 
 export const coreSkills = [
-  'Power BI',
-  'DAX',
-  'Power Query',
-  'Oracle ERP reconciliation',
-  'Excel',
-  'Data modeling',
-  'KPI reporting',
-  'Data validation'
+  "Power BI (DAX, Power Query)",
+  "Power BI Service",
+  "KPI dashboards",
+  "Star schema",
+  "Excel & VBA macros",
+  "Oracle ERP",
+  "Microsoft Fabric",
+  "SQL (basic)"
 ];
 
 export const caseStudies = [
   {
-    number: '01',
-    title: 'Construction Progress BI',
-    category: 'Power BI · Operational analytics',
+    number: "01",
+    title: "Construction Progress BI",
+    category: "Power BI · Operational analytics",
     summary:
-      'A production reporting system for construction and facade operations that brought fragmented progress, issue and delivery data into one decision-ready model.',
+      "The company had no single view of project progress. I built its first Power BI reporting, bringing progress, issue and 3D building-model data into one decision-ready model.",
     contribution:
-      'Gathered and translated reporting requirements, integrated four data sources, built semantic models and KPI logic, validated outputs and supported delivery across multiple concurrent projects.',
+      "As the only analyst, I gathered requirements from site and production managers, agreed KPIs with the CEO and department managers, and joined 4 sources (Xano REST API, Autodesk Construction Cloud, Speckle, CSV) into a star-schema model with DAX and Power Query, rolled out as 6 project dashboards.",
     engineering:
-      'Built API-driven Power BI report variants with multi-table semantic models, reusable DAX KPI measures, mobile layouts and BIM-linked visual analysis; built the REST API ingestion into Microsoft Fabric with AI-assisted coding.',
+      "The 3D building model sits beside project statistics with linked filters. When the Autodesk connector could not refresh online I switched to Speckle, and when full reloads overloaded the shared backend I moved the data flow to Microsoft Fabric (case 03).",
     outcome:
-      'Improved report refresh performance and operational visibility while supporting up to 15 stakeholders across 10 production stages.',
+      "Reporting about 25% faster for 15 stakeholders across 10 production stages, with 99% data accuracy checked against the in-house statistics app. Managers used it to spot delayed stages and off-target KPIs.",
     evidenceNote:
-      'Professional delivery is described at system level. The linked repository uses independently created demonstration data; production reports, model files and client data remain private.',
-    tags: ['Power BI', 'DAX', 'Power Query', 'Microsoft Fabric', 'Star schema'],
-    visual: 'dashboard',
+      "Professional delivery is described at system level. The linked repository uses independently created demonstration data; production reports, model files and client data remain private.",
+    tags: ["Power BI", "DAX", "Power Query", "Star schema", "Power BI Service"],
+    visual: "dashboard",
     links: [
       {
-        label: 'Open case repository',
-        href: 'https://github.com/OMBHARTIYA/construction-progress-dashboard'
+        label: "Open case repository",
+        href: "https://github.com/OMBHARTIYA/construction-progress-dashboard"
       },
       {
-        label: 'Review KPI documentation',
-        href: 'https://github.com/OMBHARTIYA/construction-progress-dashboard/blob/main/docs/kpi-proof-summary.md'
+        label: "Review KPI documentation",
+        href: "https://github.com/OMBHARTIYA/construction-progress-dashboard/blob/main/docs/kpi-proof-summary.md"
       }
     ]
   },
   {
-    number: '02',
-    title: 'Oracle ERP Reconciliation',
-    category: 'Manufacturing · Data quality',
+    number: "02",
+    title: "Oracle ERP Reconciliation",
+    category: "Manufacturing · Data quality",
     summary:
-      'An operational reconciliation process for finding differences between ERP records, shift reporting and physical production activity.',
+      "Checking ERP records against what the production lines actually produced, before the numbers reached management.",
     contribution:
-      'Reviewed production output, inventory movement, material consumption and shift records, then prepared daily reporting for engineering follow-up.',
+      "Before each management report, I checked the batch records in Oracle ERP (batch opening and closing, input and output, inventory) against what the lines actually produced, and filled in and improved the shared Excel MIS file for day and night shifts.",
     engineering:
-      'Used repeatable source checks, exception tracking and root-cause review to separate reporting errors from genuine operational deviations.',
+      "While tracking downtime, efficiency and quality on 2 lines per shift, I looked for gaps between system records and the shop floor and raised what I found, such as material overconsumption.",
     outcome:
-      'Improved the reliability of production reporting and gave engineering teams clearer evidence for downtime, quality and corrective-action discussions.',
+      "98% inventory-record accuracy, and I helped raise material yield by 8% after flagging the overconsumption.",
     evidenceNote:
-      'This case is supported by documented professional experience. ERP records, production figures and employer documents are not reproduced publicly.',
-    tags: ['Oracle ERP', 'Excel', 'Reconciliation', 'KPI reporting', 'Root-cause analysis'],
-    visual: 'reconciliation',
+      "This case is supported by documented professional experience. ERP records, production figures and employer documents are not reproduced publicly.",
+    tags: ["Oracle ERP", "Excel MIS", "Reconciliation", "Shift reporting", "Root cause analysis"],
+    visual: "reconciliation",
     links: [
-      { label: 'View résumé context', href: profile.cvAsset },
-      { label: 'Discuss the workflow', href: `mailto:${profile.email}` }
+      { label: "View résumé context", href: profile.cvAsset },
+      { label: "Discuss the workflow", href: `mailto:${profile.email}` }
     ]
   },
   {
-    number: '03',
-    title: 'API Ingestion Pipeline',
-    category: 'Microsoft Fabric · AI-assisted',
+    number: "03",
+    title: "API Ingestion Pipeline",
+    category: "Microsoft Fabric · Data pipeline",
     summary:
-      'Getting large volumes of paginated operational REST data into Microsoft Fabric without the memory spikes that full reloads caused.',
+      "Getting project data into Microsoft Fabric without the full reloads that overloaded a shared backend.",
     contribution:
-      'Built the REST API ingestion into Microsoft Fabric with AI-assisted coding: API calls, pagination and incremental loads of 5,000+ records.',
+      "Full reloads pulled all history and crashed other apps on the shared backend, and Power BI incremental refresh needed query folding, which the backend did not support. I designed a Microsoft Fabric flow and built it through AI-assisted coding.",
     engineering:
-      'Fetched data in chunks with pagination and incremental loads instead of reloading everything each time. The linked repository shows the raw-to-gold pattern on generated data.',
+      "Paginated API loads into a Lakehouse, PySpark notebooks into a Warehouse, watermark loads of 2,000–5,000 new rows a day and email alerts on every run. I also proposed backend indexing and date-range filters, which a colleague added. The linked repository shows the pattern on generated data.",
     outcome:
-      'Replaced full reloads that caused memory spikes.',
+      "Refresh time down from 5–15 minutes to 1–2 minutes, with no more full reloads.",
     evidenceNote:
-      'Built with AI-assisted coding. The linked repository is a public reference using generated data, not a copy of employer code, endpoints or data.',
-    tags: ['Microsoft Fabric', 'REST API', 'Pagination', 'Incremental loads', 'AI-assisted'],
-    visual: 'pipeline',
+      "The linked repository is a public reference using generated data, not a copy of employer code, endpoints or data.",
+    tags: ["Microsoft Fabric", "Lakehouse", "PySpark", "Watermark loads", "REST API"],
+    visual: "pipeline",
     links: [
       {
-        label: 'Open pipeline repository',
-        href: 'https://github.com/OMBHARTIYA/Api-ingestion-pipeline'
+        label: "Open pipeline repository",
+        href: "https://github.com/OMBHARTIYA/Api-ingestion-pipeline"
       },
       {
-        label: 'Review synthetic pipeline validation',
-        href: 'https://github.com/OMBHARTIYA/Api-ingestion-pipeline/blob/main/docs/validation-report.md'
+        label: "Review synthetic pipeline validation",
+        href: "https://github.com/OMBHARTIYA/Api-ingestion-pipeline/blob/main/docs/validation-report.md"
       }
     ]
   }
@@ -117,27 +117,27 @@ export const caseStudies = [
 
 export const additionalWork = [
   {
-    title: 'Warehouse Management Application',
+    title: "Warehouse OS (live full-stack app)",
     text:
-      'An AI-assisted warehouse application prototype. I designed the operational workflow and used generative-AI coding support to implement role-based views for warehouses, products, stock movements and dashboard statistics.',
-    tags: ['AI-assisted prototype', 'Next.js', 'TypeScript', 'REST API'],
-    image: 'assets/warehouse-os-stock.jpg',
-    imageAlt: 'Warehouse OS stock screen with synthetic demonstration data',
+      "My own project: a Next.js, TypeScript and Express app built through AI-assisted coding, with JWT login, user roles, stock movements and dashboard statistics. It runs on synthetic data, live on Vercel and Render.",
+    tags: ["Next.js", "TypeScript", "Express", "Synthetic data"],
+    image: "assets/warehouse-os-stock.jpg",
+    imageAlt: "Warehouse OS stock screen with synthetic demonstration data",
     links: [
-      { label: 'View live application', href: 'https://warehouse-os-app.vercel.app/' },
-      { label: 'Open repository', href: 'https://github.com/OMBHARTIYA/Warehouse-Frontend' }
+      { label: "View live application", href: "https://warehouse-os-app.vercel.app/" },
+      { label: "Open repository", href: "https://github.com/OMBHARTIYA/Warehouse-Frontend" }
     ]
   },
   {
-    title: 'BIM Model Workflow & Public IFC Viewer',
+    title: "3D Model Viewer Work & Public IFC Viewer",
     text:
-      'Professional work included collaboration on an AI-assisted Vite and Three.js BIM workflow using That Open, web-ifc and Python tooling for IFC, FRAG and GLB models, with property inspection, filtering, clipping and synchronized plan/3D views. The linked React/TypeScript repository is an independent public adaptation—not the employer implementation.',
-    tags: ['IFC / BIM', 'Three.js', 'web-ifc', 'Public React adaptation'],
+      "At work I took over an unfinished 3D viewer prototype that ran slowly with large IFC and GLB building models. Working with Codex, I reworked its rendering (instanced meshes, That Open Fragments, Draco/meshopt GLB compression, clipping and level filters) and added the features managers asked for, such as 2D/3D plan sync and status colouring. The linked repository is a separate public IFC viewer made with Codex, not the employer code.",
+    tags: ["JavaScript", "Three.js", "That Open Components", "IFC / GLB"],
     links: [
-      { label: 'Open public adaptation', href: 'https://github.com/OMBHARTIYA/open-ifc-viewer' },
+      { label: "Open public IFC viewer", href: "https://github.com/OMBHARTIYA/open-ifc-viewer" },
       {
-        label: 'Review public verification notes',
-        href: 'https://github.com/OMBHARTIYA/open-ifc-viewer/blob/main/docs/verification.md'
+        label: "Review public verification notes",
+        href: "https://github.com/OMBHARTIYA/open-ifc-viewer/blob/main/docs/verification.md"
       }
     ]
   }
@@ -145,130 +145,98 @@ export const additionalWork = [
 
 export const experience = [
   {
-    period: 'May 2025 – Jul 2026',
-    role: 'Operations & Reporting Analytics (Junior Programmer)',
-    company: 'DEFOR SA · Śrem, Poland',
+    period: "May 2025 – Jul 2026",
+    role: "Operations & Reporting Analytics (Junior Programmer)",
+    company: "DEFOR SA · Śrem, Poland",
     bullets: [
-      'Built the company’s first centralized Power BI reporting as its only analyst, giving construction and façade-production teams one view of progress across projects.',
-      'Built a star-schema model combining four data sources (REST APIs, Autodesk Construction Cloud and CSV files) across 10 production stages, with DAX measures and Power Query transformations.',
-      'Gathered reporting requirements and feedback from manufacturing and on-site managers, and agreed KPI definitions with the CEO and department managers.',
-      'Delivered dashboards to up to 15 stakeholders across 3–5 concurrent projects; managers used them to spot delayed stages and off-target KPIs, and I refined the reports from their feedback.',
-      'Built the REST API ingestion into Microsoft Fabric with AI-assisted coding (API calls, pagination, incremental loads of 5,000+ records), replacing full reloads that caused memory spikes.',
-      'Cut report refresh time from 5–15 minutes to 1–2 minutes with incremental refresh.',
-      'Built internal web applications with AI-assisted coding (Codex), using React/Vite, Xano and Python, including 2D/3D views of construction status.'
+      "Reporting about 25% faster for 15 stakeholders across 10 production stages: the company had no single view of project progress, so as its only analyst I built its first Power BI reporting, showing the 3D building model beside project statistics with linked filters, in 6 project dashboards.",
+      "99% data accuracy, checked against the in-house statistics app: I joined 4 sources (Xano REST API, Autodesk Construction Cloud, Speckle, CSV) into a star-schema model with DAX and Power Query; I switched to Speckle when the Autodesk connector could not refresh online.",
+      "Refresh time down from 5–15 minutes to 1–2 minutes: full reloads crashed other apps on the shared backend, and incremental refresh needed query folding, which the backend did not support. I designed a Microsoft Fabric flow and built it through AI-assisted coding: paginated API loads into a Lakehouse, PySpark notebooks into a Warehouse, watermark loads of 2,000–5,000 new rows a day and email alerts on every run.",
+      "Managers saw delays and off-target KPIs early: I agreed KPIs with the CEO and department managers, refined reports from site and production feedback, and proposed backend indexing and date-range filters, which a colleague added.",
+      "Smoother 3D viewing of large IFC and GLB building models: the unfinished viewer prototype ran slowly with large models, so, working with Codex, I reworked its rendering (instanced meshes, That Open Fragments, Draco/meshopt GLB compression, clipping and level filters) and added the features managers asked for, such as 2D/3D plan sync and Xano status colouring (JavaScript, Three.js).",
+      "Repetitive CAD exports automated for the design team: I fixed and extended Autodesk Inventor iLogic (VB.NET) rules and Excel VBA macros for STEP/BOM exports and batch renaming, drafting them with AI help and testing each until the output was right."
     ]
   },
   {
-    period: '2022 – Feb 2026',
-    role: 'B.Eng. Engineering & Industrial Management (full-time studies)',
-    company: 'Poznan University of Technology',
+    period: "2022 – Feb 2026",
+    role: "B.Eng. Engineering & Industrial Management (full-time studies)",
+    company: "Poznan University of Technology",
     bullets: [
-      'Full-time engineering degree in Poznań, completed alongside the transition from manufacturing operations into analytics.',
-      'Awarded February 2026, approx. 4.5/5.',
-      'Erasmus Blended Intensive Programme at Babeș-Bolyai University, Romania (2024).'
+      "Awarded February 2026, approx. 4.5/5.",
+      "Thesis (co-authored): built a project management system with Bubble.io (no-code) and AI tools that brought a company’s project data out of spreadsheets, email and WhatsApp into one place; user satisfaction rose from 3.0 to 4.5 out of 5.",
+      "Coursework: Project, Production and Quality Management; Statistics; Warehouse Management; Management Information Systems.",
+      "Erasmus Blended Intensive Programme at Babeș-Bolyai University, Romania (2024)."
     ]
   },
   {
-    period: 'Oct 2019 – Sep 2022',
-    role: 'Process Control & Reporting Engineer',
-    company: 'Flex Films Europa (UFlex Group) · Września, Poland',
+    period: "Oct 2019 – Sep 2022",
+    role: "Process Control & Reporting Engineer",
+    company: "Flex Films Europa (UFlex Group) · Września, Poland",
     bullets: [
-      'Produced the plant’s daily production reporting and kept ERP data in line with the shop floor at a BOPET and metallised packaging film plant.',
-      'Produced daily MIS reports for night and day shifts: production output, material used, downtime, and normal and special batch details.',
-      'Reconciled Oracle ERP records with shop-floor data and investigated discrepancies in production reporting.',
-      'Monitored production KPIs across 2 active lines per shift and fixed faults and errors as they came up.',
-      'Analysed efficiency gaps, downtime and quality issues to support root-cause analysis and follow-up actions.',
-      'Maintained SOPs and daily operations and maintenance checklists, ran process controls, and prepared training material.'
+      "98% inventory-record accuracy: before each management report, I checked the batch records in Oracle ERP (batch opening and closing, input and output, inventory) against what the lines actually produced.",
+      "Helped raise material yield by 8%: while tracking downtime, efficiency and quality on 2 lines per shift, I spotted material overconsumption and raised it so it could be fixed.",
+      "Management had a daily picture of the plant: I filled in and improved the shared Excel MIS file for day and night shifts, recording output, material used, downtime and its causes, and batch details.",
+      "Same checks on every shift: I ran process controls, fixed faults and errors on the line, and kept SOPs, operations and maintenance checklists and training documents up to date."
     ]
   },
   {
-    period: 'Aug 2018 – Apr 2019',
-    role: 'Intern Trainee',
-    company: 'Honda Cars India Ltd · Greater Noida, India',
+    period: "Aug 2018 – Apr 2019",
+    role: "Intern Trainee",
+    company: "Honda Cars India Ltd · Greater Noida, India",
     bullets: [
-      'Internship in the assembly frame department and HR operations: production documentation, quality checks and shop-floor coordination in automotive manufacturing.'
+      "Internship in the assembly frame department and HR operations: production documentation, quality checks and shop-floor coordination in automotive manufacturing."
     ]
   }
-];
-
-export const cvSkillGroups = [
-  {
-    title: 'Data Analytics & BI',
-    skills: 'Power BI (DAX, Power Query), semantic modeling, Excel, KPI reporting; developing SQL foundations'
-  },
-  {
-    title: 'Data Engineering & Automation',
-    skills: 'Guided/project exposure to ETL pipelines, OneLake, PySpark, Python and REST APIs; AI-assisted workflow automation and low-code/no-code'
-  },
-  {
-    title: 'Operations & Process Improvement',
-    skills: 'Requirements gathering, root-cause analysis, workflow mapping, data validation, SOP and onboarding documentation'
-  },
-  {
-    title: 'Business Applications & Integration',
-    skills: 'Oracle ERP reconciliation, Autodesk Construction Cloud, React, TypeScript, IFC and GLB data'
-  }
-];
-
-export const cvProjects = [
-  {
-    title: 'Warehouse Management System',
-    text:
-      'Designed the business workflow and used generative-AI coding support to create an inventory application prototype for products, stock movements and dashboard statistics.'
-  },
-  {
-    title: 'Building Information Application',
-    text:
-      'Co-built a React and Vite application for IFC, FRAG and GLB models with status overlays, filtering and synchronized plan/3D views to improve engineering inspection and site visibility.'
-  }
-];
-
-export const cvCredentials = [
-  'SQL for Data Science, UC Davis (Coursera), 2024'
 ];
 
 export const capabilityGroups = [
   {
-    iconKey: 'analytics',
-    title: 'Power BI & Analytics',
-    items: ['DAX and Power Query', 'KPI definition and dashboard UX', 'Refresh optimization', 'Publishing and mobile layouts'],
-    evidence: 'Professional reporting experience; the public repository uses demonstration data'
+    iconKey: "analytics",
+    title: "Power BI & Reporting",
+    items: ["DAX and Power Query", "KPI definition with management", "Incremental and scheduled refresh", "Power BI Service workspaces and apps"],
+    evidence: "Professional reporting experience; the public repository uses demonstration data"
   },
   {
-    iconKey: 'modelling',
-    title: 'SQL & Data Modeling',
-    items: ['SQL foundations for querying and validation', 'Star-schema design', 'Semantic models and relationships', 'Source reconciliation and data-quality checks'],
-    evidence: 'Semantic models and reconciliation from reporting work; SQL is being strengthened through practice'
+    iconKey: "modelling",
+    title: "Data Modeling & SQL",
+    items: ["Star-schema design", "Models joining 4 data sources", "Checking figures against the source", "SQL (basic): SELECT, WHERE, JOIN, GROUP BY"],
+    evidence: "Data models and reconciliation from reporting work; SQL is being strengthened through practice"
   },
   {
-    iconKey: 'pipelines',
-    title: 'Fabric & API Ingestion',
-    items: ['REST API ingestion into Microsoft Fabric', 'API calls and pagination', 'Incremental loads of 5,000+ records', 'Replacing full reloads that caused memory spikes'],
-    evidence: 'Built at work with AI-assisted coding; the public reference uses generated data'
+    iconKey: "pipelines",
+    title: "Fabric & API Ingestion",
+    items: ["Paginated REST API loads", "Lakehouse, PySpark notebooks and Warehouse", "Watermark loads of 2,000–5,000 new rows a day", "Email alerts on every run"],
+    evidence: "Designed by me and built through AI-assisted coding; the public reference uses generated data"
   },
   {
-    iconKey: 'automation',
-    title: 'Operations & Automation',
-    items: ['Process and root-cause analysis', 'Low-code and AI-assisted workflows', 'REST APIs and workflow applications', 'Manufacturing and construction data'],
-    evidence: 'Demonstrated through reporting, reconciliation and independently built workflow tools'
+    iconKey: "automation",
+    title: "Operations & Automation",
+    items: ["Root cause analysis", "Oracle ERP checks", "Shift production reporting", "Inventor iLogic and Excel VBA macros"],
+    evidence: "From Flex Films and DEFOR; macros and apps were drafted with AI help and tested before use"
   }
 ];
 
 export const learning = [
-  'SQL for Data Science, UC Davis (Coursera), 2024'
+  "SQL for Data Science, UC Davis (Coursera)",
+  "Python for Data Science, AI & Development, IBM",
+  "Extract, Transform and Load Data in Power BI, Microsoft",
+  "Data Analyst with Excel, Microsoft",
+  "Project Management, Microsoft",
+  "Business Analysis Foundations, LinkedIn Learning",
+  "PL-300 and DP-600 prep courses, LinkedIn Learning"
 ];
 
 export const education = [
   {
-    school: 'Poznan University of Technology',
-    detail: 'B.Eng. in Engineering & Industrial Management · approx. 4.5/5',
-    period: '2022 – 2026 · Awarded February 2026'
+    school: "Poznan University of Technology",
+    detail: "B.Eng. in Engineering & Industrial Management · approx. 4.5/5",
+    period: "2022 – 2026 · Awarded February 2026"
   },
   {
-    school: 'Babes-Bolyai University',
-    detail: 'Erasmus Blended Intensive Programme, Romania',
-    period: '2024'
+    school: "Babes-Bolyai University",
+    detail: "Erasmus Blended Intensive Programme, Romania",
+    period: "2024"
   }
 ];
 
-export const languages = ['English — Professional', 'Polish — A1, learning'];
+export const languages = ["English — Fluent (C1)", "Polish — A1, learning"];

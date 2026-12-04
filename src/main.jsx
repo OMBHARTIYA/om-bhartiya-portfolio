@@ -164,7 +164,7 @@ function Hero() {
         <div className="hero-data-flow" aria-label="Typical delivery workflow">
           <span>API · ERP · files</span>
           <ArrowRight size={16} />
-          <span>Power Query · SQL</span>
+          <span>Power Query · Fabric</span>
           <ArrowRight size={16} />
           <span>Power BI · apps</span>
         </div>
@@ -198,7 +198,7 @@ function CaseVisual({ type, title }) {
             {index < 3 && <ArrowRight size={18} aria-hidden="true" />}
           </React.Fragment>
         ))}
-        <p>Incremental window · pagination · archive · watermark on success</p>
+        <p>Pagination · watermark loads · email alert on every run</p>
       </div>
     );
   }
@@ -337,7 +337,7 @@ function Experience() {
           <span className="section-label">Professional experience</span>
           <h2>Built in operational environments.</h2>
           <p>
-            Four years across manufacturing, process control and operational reporting, with
+            Over 4 years across manufacturing, process control and operational reporting, with
             recent work focused on Power BI and decision-ready data.
           </p>
         </div>

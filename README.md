@@ -16,7 +16,7 @@ React/Vite portfolio site for Om Bhartiya, positioned as a Data & Reporting Anal
 
 ## Portfolio Positioning
 
-This site is positioned primarily for Data Analyst, Reporting Analyst, BI Analyst, Power BI Analyst and Operations Data Analyst roles. Power BI, reporting, SQL foundations, data modeling, data quality and operational domain experience lead the story. Microsoft Fabric API ingestion and workflow applications are labelled as AI-assisted.
+This site is positioned primarily for Data Analyst, Reporting Analyst, BI Analyst, Power BI Analyst and Operations Data Analyst roles. Power BI, reporting, SQL (basic), data modeling, data quality and operational domain experience lead the story. Microsoft Fabric API ingestion and workflow applications are labelled as AI-assisted.
 
 ## Run Locally
 
