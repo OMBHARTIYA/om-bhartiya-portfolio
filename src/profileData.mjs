@@ -11,12 +11,12 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/om-bhartiya-b22279185/",
   github: "https://github.com/OMBHARTIYA?tab=repositories",
   portfolio: "https://ombhartiya.github.io/om-bhartiya-portfolio/",
-  cvAsset: "assets/om-bhartiya-reporting-analyst-cv.pdf?v=20261129",
+  cvAsset: "assets/om-bhartiya-reporting-analyst-cv.pdf?v=20261206",
   availability: "Poznań-based · open to relocation and on-site, hybrid or remote opportunities",
   targetRoles: "reporting, data and operations analyst roles in Poland, where better reporting supports better decisions.",
   footerSkills: "Power BI · Operations Reporting · Oracle ERP",
   summary:
-    "I turn operational data into KPI reporting, data models and automated data flows, with over 4 years across manufacturing and reporting work. At DEFOR SA I built the company’s first Power BI reporting, bringing 3D building models and project data into one view and making reporting about 25% faster. When full refreshes overloaded the backend, I moved the data flow to Microsoft Fabric, built through AI-assisted coding. Before that, I spent 3 years on shift reporting and Oracle ERP checks at Flex Films Europa (UFlex Group). I hold a B.Eng. in Engineering & Industrial Management from Poznań University of Technology. My SQL is at a basic level and I am strengthening it through practice."
+    "I have over 4 years in operations reporting and KPI tracking, including over a year building Power BI dashboards and data models. At DEFOR SA I built the company’s first Power BI reporting as its only analyst: 6 project dashboards, 99% data accuracy and reporting about 25% faster. When full refreshes overloaded the backend, I moved the data flow to Microsoft Fabric, built through AI-assisted coding. Before that, I spent 3 years on shift reporting and Oracle ERP checks at Flex Films Europa (UFlex Group). I hold a B.Eng. in Engineering & Industrial Management from Poznań University of Technology. My SQL is at a basic level and I am strengthening it through practice."
 };
 
 export const verifiedScope = [
@@ -33,6 +33,7 @@ export const coreSkills = [
   "Star schema",
   "Excel & VBA macros",
   "Oracle ERP",
+  "Power Automate",
   "Microsoft Fabric",
   "SQL (basic)"
 ];
@@ -47,7 +48,7 @@ export const caseStudies = [
     contribution:
       "As the only analyst, I gathered requirements from site and production managers, agreed KPIs with the CEO and department managers, and joined 4 sources (Xano REST API, Autodesk Construction Cloud, Speckle, CSV) into a star-schema model with DAX and Power Query, rolled out as 6 project dashboards.",
     engineering:
-      "The 3D building model sits beside project statistics with linked filters. When the Autodesk connector could not refresh online I switched to Speckle, and when full reloads overloaded the shared backend I moved the data flow to Microsoft Fabric (case 03).",
+      "The 3D building model sits beside project statistics with linked filters. Issues from production, site and warehouse can be filtered by category, department, floor and unit, each with its photo, date, status and who resolved it, and a timeline chart shows how long each unit spent in each stage. A Power Automate button lets users refresh the report. When the Autodesk connector could not refresh online I switched to Speckle, and when full reloads overloaded the shared backend I moved the data flow to Microsoft Fabric (case 03).",
     outcome:
       "Reporting about 25% faster for 15 stakeholders across 10 production stages, with 99% data accuracy checked against the in-house statistics app. Managers used it to spot delayed stages and off-target KPIs.",
     evidenceNote:
@@ -150,10 +151,11 @@ export const experience = [
     company: "DEFOR SA · Śrem, Poland",
     bullets: [
       "Reporting about 25% faster for 15 stakeholders across 10 production stages: the company had no single view of project progress, so as its only analyst I built its first Power BI reporting, showing the 3D building model beside project statistics with linked filters, in 6 project dashboards.",
-      "99% data accuracy, checked against the in-house statistics app: I joined 4 sources (Xano REST API, Autodesk Construction Cloud, Speckle, CSV) into a star-schema model with DAX and Power Query; I switched to Speckle when the Autodesk connector could not refresh online.",
+      "99% data accuracy, checked against the in-house statistics app: I joined 4 sources (Xano REST API, Autodesk Construction Cloud, Speckle, CSV) into a star-schema model with DAX and Power Query.",
+      "Production, site and warehouse issues caught early: I added issues data by category, department, floor and unit (click an issue for its photo, date, status and who resolved it) and a timeline chart of how long each unit spent in each stage.",
       "Refresh time down from 5–15 minutes to 1–2 minutes: full reloads crashed other apps on the shared backend, and incremental refresh needed query folding, which the backend did not support. I designed a Microsoft Fabric flow and built it through AI-assisted coding: paginated API loads into a Lakehouse, PySpark notebooks into a Warehouse, watermark loads of 2,000–5,000 new rows a day and email alerts on every run.",
       "Managers saw delays and off-target KPIs early: I agreed KPIs with the CEO and department managers, refined reports from site and production feedback, and proposed backend indexing and date-range filters, which a colleague added.",
-      "Smoother 3D viewing of large IFC and GLB building models: the unfinished viewer prototype ran slowly with large models, so, working with Codex, I reworked its rendering (instanced meshes, That Open Fragments, Draco/meshopt GLB compression, clipping and level filters) and added the features managers asked for, such as 2D/3D plan sync and Xano status colouring (JavaScript, Three.js).",
+      "Smoother 3D viewing of large IFC and GLB building models: working with Codex, I reworked the slow viewer prototype’s rendering (instanced meshes, That Open Fragments, Draco/meshopt compression, clipping and level filters) and added 2D/3D plan sync and Xano status colouring (JavaScript, Three.js).",
       "Repetitive CAD exports automated for the design team: I fixed and extended Autodesk Inventor iLogic (VB.NET) rules and Excel VBA macros for STEP/BOM exports and batch renaming, drafting them with AI help and testing each until the output was right."
     ]
   },
@@ -163,7 +165,7 @@ export const experience = [
     company: "Poznan University of Technology",
     bullets: [
       "Awarded February 2026, approx. 4.5/5.",
-      "Thesis (co-authored): built a project management system with Bubble.io (no-code) and AI tools that brought a company’s project data out of spreadsheets, email and WhatsApp into one place; user satisfaction rose from 3.0 to 4.5 out of 5.",
+      "Thesis (co-authored): used AI tools to build a project management application that brought a company’s project data out of spreadsheets, email and WhatsApp into one place; user satisfaction rose from 3.0 to 4.5 out of 5.",
       "Coursework: Project, Production and Quality Management; Statistics; Warehouse Management; Management Information Systems.",
       "Erasmus Blended Intensive Programme at Babeș-Bolyai University, Romania (2024)."
     ]
@@ -176,7 +178,7 @@ export const experience = [
       "98% inventory-record accuracy: before each management report, I checked the batch records in Oracle ERP (batch opening and closing, input and output, inventory) against what the lines actually produced.",
       "Helped raise material yield by 8%: while tracking downtime, efficiency and quality on 2 lines per shift, I spotted material overconsumption and raised it so it could be fixed.",
       "Management had a daily picture of the plant: I filled in and improved the shared Excel MIS file for day and night shifts, recording output, material used, downtime and its causes, and batch details.",
-      "Same checks on every shift: I ran process controls, fixed faults and errors on the line, and kept SOPs, operations and maintenance checklists and training documents up to date."
+      "Same checks on every shift: I ran process controls, fixed line faults and kept SOPs, maintenance checklists and training documents up to date."
     ]
   },
   {
@@ -193,7 +195,7 @@ export const capabilityGroups = [
   {
     iconKey: "analytics",
     title: "Power BI & Reporting",
-    items: ["DAX and Power Query", "KPI definition with management", "Incremental and scheduled refresh", "Power BI Service workspaces and apps"],
+    items: ["DAX and Power Query", "KPI definition with management", "Incremental and scheduled refresh", "Publishing, workspaces and apps in Power BI Service", "Power Automate report refresh button"],
     evidence: "Professional reporting experience; the public repository uses demonstration data"
   },
   {
