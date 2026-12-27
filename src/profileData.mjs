@@ -126,6 +126,7 @@ export const additionalWork = [
     imageAlt: "stageflow: a synthetic 3D office building, each panel coloured by how far it is",
     imagePosition: "center",
     links: [
+      { label: "View live demo", href: "https://om-stageflow.vercel.app" },
       { label: "Open repository", href: "https://github.com/OMBHARTIYA/stageflow" }
     ]
   },
