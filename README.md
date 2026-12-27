@@ -7,7 +7,7 @@ React/Vite portfolio site for Om Bhartiya, positioned as a Data & Reporting Anal
 - Focused Data & Reporting Analyst / Power BI Analyst positioning
 - Verified professional scope without unsupported headline metrics
 - Three visible case studies: Construction Progress BI, API Ingestion Pipeline, and Oracle ERP Reconciliation
-- Supporting Warehouse Management and IFC application work
+- Supporting stageflow (report and 3D model concept), Warehouse Management and IFC application work
 - Experience written as concise, evidence-based bullets
 - Skills connected directly to case-study evidence
 - Education, professional learning, and languages labelled separately
@@ -48,5 +48,6 @@ replaced by an automatic generator.
   - `https://github.com/OMBHARTIYA/construction-progress-dashboard`
   - `https://github.com/OMBHARTIYA/Api-ingestion-pipeline`
   - `https://github.com/OMBHARTIYA/open-ifc-viewer`
+  - `https://github.com/OMBHARTIYA/stageflow`
 - Live personal project:
   - `https://warehouse-os-app.vercel.app/`

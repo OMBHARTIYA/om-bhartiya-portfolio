@@ -118,6 +118,18 @@ export const caseStudies = [
 
 export const additionalWork = [
   {
+    title: "stageflow: the report and the 3D model on one screen",
+    text:
+      "My own concept: what a report tool like Power BI and a design tool like Revit could do together. Pick a stage and its panels light up on the building; click a panel to see its dates; press Play to watch the building go up. I set the idea, the features and the look, and tried it out as it grew; the Rust code was written through AI-assisted coding with Claude Code and is checked by 166 automatic tests. All data is synthetic.",
+    tags: ["AI-assisted coding", "Rust", "WebAssembly", "IFC / glTF", "Synthetic data"],
+    image: "assets/stageflow-model.jpg",
+    imageAlt: "stageflow: a synthetic 3D office building, each panel coloured by how far it is",
+    imagePosition: "center",
+    links: [
+      { label: "Open repository", href: "https://github.com/OMBHARTIYA/stageflow" }
+    ]
+  },
+  {
     title: "Warehouse OS (live full-stack app)",
     text:
       "My own project: a Next.js, TypeScript and Express app built through AI-assisted coding, with JWT login, user roles, stock movements and dashboard statistics. It runs on synthetic data, live on Vercel and Render.",

@@ -307,7 +307,7 @@ function AdditionalWork() {
       <div className="additional-work-grid">
         {additionalWork.map((item) => (
           <article className={`additional-work-card ${item.image ? 'with-image' : ''}`} key={item.title}>
-            {item.image && <img src={assetPath(item.image)} alt={item.imageAlt} loading="lazy" decoding="async" />}
+            {item.image && <img src={assetPath(item.image)} alt={item.imageAlt} style={item.imagePosition && { objectPosition: item.imagePosition }} loading="lazy" decoding="async" />}
             <div>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
